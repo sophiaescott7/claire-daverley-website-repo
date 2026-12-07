@@ -70,6 +70,18 @@ a:focus-visible, summary:focus-visible, button:focus-visible {
   gap: 1.25rem;
 }
 
+.author-banner {
+  background: var(--soft-pink);
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: clamp(.78rem, 1.5vw, .95rem);
+  font-weight: 700;
+  letter-spacing: .08em;
+  text-align: center;
+  text-transform: uppercase;
+  padding-block: .55rem;
+}
+
 .site-name, .footer-name {
   color: var(--white);
   font-family: var(--sans);
@@ -205,10 +217,10 @@ h3 { font-size: 1.15rem; }
 .button:hover { border-color: var(--button-blue-hover); background: var(--button-blue-hover); color: var(--white); }
 .button--small { min-height: 2.5rem; padding: .5rem .75rem; font-size: .86rem; }
 
-.subscribe-section { display: grid; gap: 1.5rem; align-items: start; }
-.subscribe-copy > p:not(.eyebrow) { max-width: 40rem; }
-.subscribe-link-card { display: grid; gap: .5rem; align-content: center; padding: 1.25rem; border: 1px solid var(--line); border-radius: .35rem; background: var(--white); }
-.subscribe-link-card p { margin: 0 0 .4rem; }
+.subscribe-section { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.25rem; align-items: start; }
+.subscribe-copy { width: 100%; }
+.subscribe-copy > p:not(.eyebrow) { max-width: none; }
+.subscribe-section > .button { justify-self: start; }
 .media-grid { display: grid; gap: 1.25rem; }
 .media-card { display: flex; min-width: 0; flex-direction: column; align-items: flex-start; gap: .75rem; padding: 1.25rem; border: 1px solid var(--line); border-radius: .35rem; background: var(--white); }
 .media-card h3 { margin: 0; }
@@ -264,7 +276,6 @@ h3 { font-size: 1.15rem; }
   .featured-book { grid-template-columns: minmax(8rem, 44%) 1fr; }
   .event-card { grid-template-columns: 4.5rem 1fr auto; }
   .event-card .button { grid-column: auto; }
-  .subscribe-section { grid-template-columns: minmax(0, 1fr) minmax(17rem, .8fr); gap: 2rem; }
   .media-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .book-page { grid-template-columns: minmax(14rem, .7fr) minmax(0, 1.3fr); gap: 2.5rem; align-items: start; }
   .book-cover { position: sticky; top: 1rem; }
