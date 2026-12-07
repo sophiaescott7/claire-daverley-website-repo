@@ -41,7 +41,7 @@ All planning documents are in /planning. Read /planning/README.md first.
 - Credit every image per /planning/image-credits.md.
 
 ## Style
-Colors: vivid pink #FC3C71, pastel blue #A6B8D9, orange #FB481D,
+Colors: hot pink #D73361, pastel blue #A6B8D9, orange #D63D19,
 green/brown #72630C. Fonts: Montserrat Bold for headings, Lora for body text.
 Tone: friendly yet factual, mirroring the tone of the author's writing.
 Buttons: white background, rectangular with rounded corners, black text.

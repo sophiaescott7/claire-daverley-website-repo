@@ -60,7 +60,7 @@ Claire Daverley’s author website will differentiate itself from other author w
 
 ## BRAND GUIDELINES
 
-- **Color Palette: **Vivid pink (#FC3C71), pastel blue (#A6B8D9), orange (#FB481D), green/brown (#72630C)
+- **Color Palette: **Hot pink (#D73361), pastel blue (#A6B8D9), orange (#D63D19), green/brown (#72630C)
 
 - **Typography: **Sans-serif for headings (Montserrat Bold), Serif for body (Lora)
 

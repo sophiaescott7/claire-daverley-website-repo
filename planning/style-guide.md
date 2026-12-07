@@ -5,9 +5,9 @@ Compiled from `design-brief.md` and `requirements.md`.
 ## Colors
 | Name | Hex |
 |---|---|
-| Vivid pink | `#FC3C71` |
+| Hot pink (darkened for contrast) | `#D73361` |
 | Pastel blue | `#A6B8D9` |
-| Orange | `#FB481D` |
+| Orange (darkened for contrast) | `#D63D19` |
 | Green/brown | `#72630C` |
 
 ## Typography

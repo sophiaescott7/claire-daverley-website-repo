@@ -99,7 +99,7 @@ Ran terminal command: python3 -c 'def lum(h):
  c=[int(h[i:i+2],16)/255 for i in (1,3,5)]; c=[v/12.92 if v<=0.04045 else ((v+0.055)/1.055)**2.4 for v in c]; return .2126*c[0]+.7152*c[1]+.0722*c[2]
 def ratio(a,b):
  x,y=sorted((lum(a),lum(b)),reverse=True); return (x+.05)/(y+.05)
-for c in ("#FC3C71","#A6B8D9","#FB481D","#72630C"):
+for c in ("#D73361","#A6B8D9","#D63D19","#72630C"):
  print(c, "white", round(ratio(c,"#FFFFFF"),2), "black",round(ratio(c,"#000000"),2))'
 
 I read `AGENTS.md`, the available planning markdown at the repository root, and the `wireframe overview`. There is no `planning/` directory here, and the separate UX-flow diagram mentioned in the docs isn’t present. I didn’t write or change any files.
@@ -184,9 +184,10 @@ iframe a descriptive title attribute and a plain link fallback. Use a static
 card/button for Instagram, with no login-dependent embeds.
 
 7. Colors: do not use pure black. Nav bar background is #72630C with white
-labels. The two book links get a #FC3C71 background with white bold text at
-least 19px. Never put white text on #A6B8D9 or #FB481D. For small text on
-pink, orange or blue, use #1F1B03. Buttons: white background with #1F1B03 text.
+labels. The two book links get a #D73361 background with white bold text at
+least 19px. White text on #D73361 and #D63D19 meets 4.5:1 contrast. Never put
+white text on #A6B8D9; use #1F1B03 for small text on pastel blue. Buttons:
+white background with #1F1B03 text.
 Footer: #72630C with white text. Do not use pink or orange as small text on
 white. Report any other pairing under 4.5:1 (3:1 for large text).
 

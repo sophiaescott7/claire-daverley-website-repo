@@ -52,8 +52,8 @@ Charleston, SC
 
 [Tickets](https://ladybirdbooks.org/events)
 
-![Photograph of Claire Daverley smiling in front of a bookstore holding up a copy of People in Love.](planning/images/images-11-2.jpeg)
+![Claire Daverley holding People in Love in a bookstore doorway.](planning/images/images-11-2.jpeg)
 
-![Photograph of Claire Daverley in conversation with another author at an event for People in Love.](planning/images/images-10-2.jpeg)
+![Claire Daverley seated beside another author during a bookstore conversation.](planning/images/images-10-2.jpeg)
 
-![Photograph of Claire Daverley smiling in front of a bookstore holding up a copy of People in Love.](planning/images/images-9-2.jpeg)
+![Claire Daverley holding her book in front of a People in Love window display.](planning/images/images-9-2.jpeg)

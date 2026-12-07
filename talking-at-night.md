@@ -1,6 +1,6 @@
 # Talking at Night — product page
 
-![Cover of Talking at Night by Claire Daverley, showing two people sitting on a hillside beneath a large cloud.](planning/images/fullpage.do_.jpeg)
+![Cover of Talking at Night by Claire Daverley.](planning/images/fullpage.do_.jpeg)
 
 ## ABOUT THE BOOK
 

@@ -1,6 +1,6 @@
 # People in Love — product page
 
-![Cover of People in Love by Claire Daverley, showing two people lying together on a couch.](planning/images/9780593653517_p0.jpg.webp)
+![Cover of People in Love by Claire Daverley.](planning/images/9780593653517_p0.jpg.webp)
 
 ## ABOUT THE BOOK
 

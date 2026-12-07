@@ -1,8 +1,8 @@
 :root {
   color-scheme: light;
   --ink: #1F1B03;
-  --pink: #FC3C71;
-  --orange: #FB481D;
+  --pink: #D73361;
+  --orange: #D63D19;
   --button-blue: #607493;
   --button-blue-hover: #526787;
   --paper: #FFFDF8;
@@ -93,7 +93,7 @@ a:focus-visible, summary:focus-visible, button:focus-visible {
   white-space: nowrap;
 }
 
-.nav-toggle { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; }
+.nav-toggle { display: none; position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; }
 .nav-toggle-label { display: none; }
 
 .site-nav {
@@ -298,6 +298,7 @@ h3 { font-size: 1.15rem; }
 }
 
 @media (max-width: 41.999rem) {
+  .nav-toggle { display: block; }
   .nav-toggle-label {
     display: inline-flex;
     align-items: center;
