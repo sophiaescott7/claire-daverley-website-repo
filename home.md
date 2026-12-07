@@ -42,4 +42,4 @@ Gentle musings from an author dwelling in Scotland, balancing the joy, truth and
 
 **Claire Daverley on the Writer's Routine Podcast:** <https://open.spotify.com/episode/6FCQ74K9GqW7RhSVu0oT7M?si=a1ecf08391494ad2>
 
-**Claire Daverley on the Life in Pages Podcast:** <https://open.spotify.com/episode/3yZ1VJLWphG4PZTUNohElw?si=43053bf6a2bb45aa>
+**Claire Daverley on the Life in Pages Podcast:** <https://open.spotify.com/episode/3yZ
